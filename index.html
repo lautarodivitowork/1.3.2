@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b0f17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Ascend" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Ascend — RPG Personal</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header class="topbar hidden" id="topbar">
+      <div>
+        <div class="eyebrow">ASCEND SYSTEM</div>
+        <div id="topbarTitle" class="topbar-title">Inicio</div>
+      </div>
+      <div id="miniLevel" class="mini-level"></div>
+    </header>
+
+    <main id="screen"></main>
+
+    <nav id="bottomNav" class="bottom-nav hidden" aria-label="Navegación principal">
+      <button class="nav-btn active" data-view="home"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.8 12 3l9 7.8v9.2a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></span><small>Inicio</small></button>
+      <button class="nav-btn" data-view="missions"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v16l-7-3-7 3V5a2 2 0 0 1 2-2z"/><path d="M8.5 8h7M8.5 12h5"/></svg></span><small>Misiones</small></button>
+      <button class="nav-btn" data-view="dungeon"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V9l7-6 7 6v12"/><path d="M8 21v-7h8v7M9 10h.01M15 10h.01"/></svg></span><small>Dungeon</small></button>
+      <button class="nav-btn" data-view="character"><span class="nav-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c.6-4.3 3.1-6.5 7.5-6.5s6.9 2.2 7.5 6.5"/></svg></span><small>Personaje</small></button>
+    </nav>
+  </div>
+
+  <dialog id="missionDialog" class="modal"></dialog>
+  <dialog id="levelDialog" class="modal"></dialog>
+  <dialog id="confirmDialog" class="modal"></dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
